@@ -6,7 +6,7 @@
 
 *One intelligent layer. Across real-world domains.*
 
-[![InkMind 官网](https://img.shields.io/badge/官网-InkMind-111111)](https://viatumlab.com/)
+[![InkMind 官网](https://img.shields.io/badge/官网-InkMind-111111)](https://inkmind-ai.com/)
 
 **在研究与真实世界之间，构建下一层可能。**
 
@@ -238,9 +238,9 @@
 
 ## 联系我们
 
-- 官网：[星途弧光 InkMind](https://viatumlab.com/)
+- 官网：[星途弧光 InkMind](https://inkmind-ai.com/)
 - 邮箱：[联系 InkMind](mailto:axiom@viatumlab.com)
-- 研究交流社区：[InkMindSpace](https://inkmind-ai.com/)
+- 研究交流社区：[InkMindSpace](https://inkmindspace.com/)
 
 <div align="center">
 

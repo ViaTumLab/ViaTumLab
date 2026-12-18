@@ -2,62 +2,54 @@
 
 <h1><img src="icon.png" width="34" alt="星途弧光 InkMind 图标" style="vertical-align: middle"/> 星途弧光 InkMind</h1>
 
-**构建 Harness 中间层的前沿实验室**
+**构建跨场景智能基础设施**
 
-*One intelligent layer. Across real-world domains.*
+连接模型、工具与真实世界，让智能在每一个场景中持续工作。
 
-[![InkMind 官网](https://img.shields.io/badge/官网-InkMind-111111)](https://inkmind-ai.com/)
-
-**在研究与真实世界之间，构建下一层可能。**
+[InkMind 官网](https://inkmind-ai.com/) · [InkMind Harness](https://harness.inkmind-ai.com/home) · [接入文档](https://harness.inkmind-ai.com/docs) · [InkMind Space](https://inkmindspace.com/)
 
 </div>
 
 ---
 
-## 缺失的一层
+## InkMind Harness · 按任务匹配专业工作流
 
-在模型之上、应用之下，存在一个缺失的层 —— **Harness 层**。
+通过 **InkMind Harness** 的统一 API，你可以在 Codex、Claude Code、Cursor 等客户端调用模型，也可以用增强版 API Key 为 Agent 接入专业工作流。
 
-模型提供通用智能，InkMind 构建工作的环境：把工具、上下文、记忆与执行控制连接起来，做成**可复用、可迁移的 Agent 系统底座**。我们探索智能体如何跨任务、跨场景持续工作 —— 让下一个想法，真正运行起来。
+制作演示文稿时，工作流会引导 Agent 先明确受众和目标，再梳理大纲、编排页面，最后检查排版并交付可编辑的 PPTX。制作视频时，Agent 则从整理素材和规划分镜开始，剪辑后再检查画面、声音和节奏。
 
-## 我们在构建
+| API Key | 使用方式 |
+| --- | --- |
+| 普通版 | 调用所选渠道的模型，沿用客户端已有的指令、工具和工作流。 |
+| 增强版 | 在演示文稿、视频制作、商业分析等已支持的场景中，为 Agent 提供执行步骤、工具使用指导和成果检查点。 |
 
-### ViaHarness — 多场景统一 Harness 基础设施
+在控制台选择渠道并创建 API Key，然后按[接入文档](https://harness.inkmind-ai.com/docs)配置客户端的 API 地址、密钥和模型。文件读写和命令执行仍由客户端按已有权限完成。
 
-> Build the core once. Adapt the last mile.
+## 智能体基础设施（Agent Infra）
 
-- **任务感知路由** — 理解任务、执行阶段与领域约束，在成本、速度和质量之间自动选择模型、Skill 与策略（`model = "auto"`）
-- **兼容现有工作流** — 继续使用 Codex、Claude Code、Cursor 等终端，只需把 API 地址指向 ViaHarness
-- **成本可控、决策可解释** — 记录每一次选择的原因、成本、耗时与重试
-- **跨场景迁移** — 统一内核（执行编排、上下文记忆、评测反馈、权限审计）复用于金融、医疗、教育、科研、政务等众多领域，每个领域只需适配最后一公里
+**MetaHarness** 是 InkMind 的跨领域通用内核，负责组织执行步骤、管理上下文与记忆、接入工具，并支持评测与权限审计。
 
-## Harness 前沿探索
+基于这一内核，我们适配不同模型和客户端，把专业任务的操作方法与验收标准整理成可复用的工作流。定制工作流时，我们还会接入企业知识库和业务系统，用实际任务评测效果、改进流程。
 
-### 递归自我改进（RSI）
+我们正在探索金融、医疗、教育、科研和政务等领域的[行业方案](https://inkmind-ai.com/#scenarios)。当前可用的工作流见 [InkMind Harness 场景列表](https://harness.inkmind-ai.com/home#scenarios)。
 
-1. **Execution-Grounded Learning** — 从真实执行轨迹中学习
-2. **Recursive Self-Improvement** — 生成、评测并迭代模型路由、Skill、工作流与记忆策略
-3. **Verifiable Evolution** — 通过基准、独立评测、版本追踪与回退机制，实现可验证的安全演化
+## 研究方向
 
-### 工具分布外泛化（AffordanceShift）
+### InkMind RSI · 递归自我改进
 
-研究任务目标与输入不变、可用工具发生变化时，Harness 如何理解工具能力、选择正确工具、绑定参数并验证执行结果。
+Agent 如何利用执行反馈改进工作流？我们研究如何从真实任务的执行轨迹中定位问题，调整模型路由、工具选择或记忆策略，再通过独立评测检验改动是否有效。版本记录便于追溯变化，必要时可回退到先前版本。[查看改进前后的执行对比](https://inkmind-ai.com/#viarsi)
 
-- **接口泛化** — 适应工具名称、说明、参数与返回格式的变化
-- **工具族泛化** — 迁移到来自新提供方或新工具族的相似能力
-- **能力泛化** — 仅根据描述与 Schema 理解并使用开发阶段未见的新能力
+### AffordanceShift · 工具分布外泛化
 
-### GUI 记忆分布外泛化（ScreenMemory）
+当任务目标和输入不变，工具接口、提供方或可用能力发生变化时，Agent 能否照常完成任务？我们研究 Agent 如何根据工具说明和接口定义选择工具、填写参数并验证结果，尤其关注开发阶段未见过的工具。
 
-研究工具保持固定、GUI 轨迹的长度、结构、干扰与信息更新发生变化时，Agent 如何持续保留、更新并追溯后续行动所需的任务状态。
+### ScreenMemory · 图形界面（GUI）记忆分布外泛化
 
-- **长程记忆** — 在更长的交互历史中保留关键状态
-- **结构与干扰鲁棒性** — 应对分支、回退、交错子任务及无关窗口干扰
-- **状态修订** — 识别过期信息，处理失效、冲突与恢复，并保留可审计证据
+当用户切换窗口、回退操作或更新信息时，Agent 如何判断哪些信息仍然有效？我们固定可用工具，改变交互时长、任务分支和干扰程度，评测 Agent 能否记住关键状态、修正过期信息并追溯判断依据。
 
 ## InkMind 团队
 
-创始团队来自北京大学与清华大学，汇聚多名顶尖基础模型团队成员，孵化于国家重点实验室。
+InkMind 孵化于国家重点实验室。创始团队来自北京大学和清华大学，多位成员曾参与基础模型研发。
 
 <table>
   <tr>
@@ -83,8 +75,8 @@
     </td>
     <td align="center" width="20%">
       <a href="https://trilarflagz.github.io/">
-        <img src="https://github.com/Trilarflagz.png" width="100px;" alt="Jingqi Tian"/><br />
-        <sub><b>田景绮 Jingqi Tian</b></sub>
+        <img src="https://github.com/Trilarflagz.png" width="100px;" alt="田景绮 (Keira)"/><br />
+        <sub><b>田景绮 (Keira)</b></sub>
       </a>
       <br />
       <sub>联合创始人</sub>
@@ -166,6 +158,26 @@
   </tr>
   <tr>
     <td align="center" width="20%">
+      <a href="https://github.com/ticotica4">
+        <img src="https://github.com/ticotica4.png" width="100px;" alt="Zhichen Chen"/><br />
+        <sub><b>陈智宸 (Zhichen Chen)</b></sub>
+      </a>
+      <br />
+      <sub>MetaHarness团队核心</sub>
+      <br />
+      <sub>北京大学</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://github.com/sodaYoYo-0">
+        <img src="https://github.com/sodaYoYo-0.png" width="100px;" alt="Xiaoxi Zeng"/><br />
+        <sub><b>曾小茜 (Xiaoxi Zeng)</b></sub>
+      </a>
+      <br />
+      <sub>MetaHarness团队核心</sub>
+      <br />
+      <sub>清华大学</sub>
+    </td>
+    <td align="center" width="20%">
       <a href="https://github.com/wiwiqqfmm">
         <img src="avatars/li_jiayang.jpg" width="100px;" alt="Jiayang Li"/><br />
         <sub><b>李佳阳 Jiayang Li</b></sub>
@@ -181,7 +193,7 @@
         <sub><b>杨宗 ZongYang</b></sub>
       </a>
       <br />
-      <sub>Harness架构师</sub>
+      <sub>Harness 架构师</sub>
       <br />
       <sub>武汉大学</sub>
     </td>
@@ -193,13 +205,15 @@
       <br />
       <sub>Harness 架构师</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="20%">
       <a href="https://github.com/reeeexchen">
         <img src="https://github.com/reeeexchen.png" width="100px;" alt="Kengbin Chen"/><br />
         <sub><b>陈铿彬 Kengbin Chen</b></sub>
       </a>
       <br />
-      <sub>Harness研发</sub>
+      <sub>Harness 研发</sub>
     </td>
     <td align="center" width="20%">
       <a href="https://scholar.google.com/citations?user=ej0paiIAAAAJ&amp;hl=en">
@@ -211,8 +225,6 @@
       <br />
       <sub>北京大学</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="20%">
       <a href="https://github.com/JiayuDing031020">
         <img src="https://github.com/JiayuDing031020.png" width="100px;" alt="Jiayu Ding"/><br />
@@ -229,21 +241,14 @@
         <sub><b>邱子毅 Ziyi Qiu</b></sub>
       </a>
       <br />
-      <sub>LLM infra团队负责人</sub>
+      <sub>LLM Infra 团队负责人</sub>
       <br />
       <sub>清华大学</sub>
     </td>
   </tr>
 </table>
 
-## 联系我们
+## 合作与交流
 
-- 官网：[星途弧光 InkMind](https://inkmind-ai.com/)
-- 邮箱：[联系 InkMind](mailto:axiom@viatumlab.com)
-- 研究交流社区：[InkMindSpace](https://inkmindspace.com/)
-
-<div align="center">
-
-**Let's build the next layer.**
-
-</div>
+- **[项目合作](https://inkmind-ai.com/#contact)** · 欢迎企业、高校和科研团队来信 [eter1118@163.com](mailto:eter1118@163.com)，洽谈 AI 应用定制、模型与系统开发或联合研发。
+- **[InkMind Space](https://inkmindspace.com/)** · 加入开放研究社区，参与多模态、大语言模型与智能体方向的课题研究、交流和成果分享。

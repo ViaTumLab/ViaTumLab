@@ -163,7 +163,7 @@ InkMind 孵化于国家重点实验室。创始团队来自北京大学和清华
         <sub><b>陈智宸 (Zhichen Chen)</b></sub>
       </a>
       <br />
-      <sub>MetaHarness团队核心</sub>
+      <sub>MetaHarness团队</sub>
       <br />
       <sub>北京大学</sub>
     </td>
@@ -173,7 +173,7 @@ InkMind 孵化于国家重点实验室。创始团队来自北京大学和清华
         <sub><b>曾小茜 (Xiaoxi Zeng)</b></sub>
       </a>
       <br />
-      <sub>MetaHarness团队核心</sub>
+      <sub>MetaHarness团队</sub>
       <br />
       <sub>清华大学</sub>
     </td>
